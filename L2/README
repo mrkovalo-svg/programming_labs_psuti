@@ -10,5 +10,5 @@
 
 ## Запуск программы
 ```bash
-go run .L2/main.go
+go run .L2/lab2.go
 ```
